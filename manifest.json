@@ -2,8 +2,8 @@
   "name": "TR-Z X",
   "author": "Tingrui Zhang",
   "copyright": "Copyright (c) 2026 Tingrui Zhang",
-  "release": "x-server-auto7-2026102902",
-  "status": "server-auto7 compatible release metadata reviewed; Root review complete; actual publication is authoritative in GitHub Release API",
+  "release": "x-cbp3499-reader-2026120301",
+  "status": "Current seven-client distribution; GitHub Release API is authoritative for live publication state",
   "layout": "one executable per desktop ZIP; pure Chrome extension per plugin ZIP",
   "credentials_included": false,
   "artifacts": [
@@ -1190,40 +1190,88 @@
   "historical_metadata_scope": "Existing grouped-release, artifact-list and verification sections retain their original package scopes. Current per-product manual downloads are listed in current_manual_downloads; that list does not create device offers or change OTA compatibility bridges.",
   "current_manual_downloads": {
     "acelynk-portable-x": {
-      "version": "3.9.1X",
-      "build": 2026110101,
+      "product_id": "acelynk-portable-x",
+      "name": "ACELYNK_Portable.V3.9.25X.zip",
+      "version": "3.9.25X",
+      "build": 2026112901,
       "platform": "windows-x64",
-      "release_id": 430775227,
-      "tag": "x-ota-device-v1-acelynk-portable-x-2026110101-21d0afe0be51",
-      "asset_id": 699164391,
-      "asset_name": "OTA-DEVICE.acelynk-portable-x.windows-x64.2026110101.21d0afe0be51.zip",
-      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/x-ota-device-v1-acelynk-portable-x-2026110101-21d0afe0be51/OTA-DEVICE.acelynk-portable-x.windows-x64.2026110101.21d0afe0be51.zip",
-      "bytes": 48047979,
-      "sha256": "21D0AFE0BE51216014DF9893173F78FD1D437E2D12295A163ABEBF6739BF6791",
-      "files": [
-        {
-          "name": "ACELYNK Tool X.exe",
-          "bytes": 48256728,
-          "sha256": "2197A7B7B4CF7E0B75DDDD0D765C650370C62F8927DFD072259F66B87B4A3C75"
-        }
-      ],
+      "bytes": 48448352,
+      "sha256": "741F6264547300A5A85A9E80F8BAFC284A07AAB45FED44B1B21A34AD3B2493A9",
       "signer_thumbprint": "07D2250BACA71A0EABDA670B6A2BD5A63F204453",
-      "delivery": "manual_download_only",
-      "creates_device_offers": false
+      "asset_id": 828838328,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/ACELYNK_Portable.V3.9.25X.zip"
+    },
+    "temu-invoice-4.6-x": {
+      "product_id": "temu-invoice-4.6-x",
+      "name": "TEMU-Invoice-PDF-Converter-4.7.17X.zip",
+      "version": "4.7.17X",
+      "build": 2026112701,
+      "platform": "windows-x64",
+      "bytes": 17656464,
+      "sha256": "1F28F7FE16763F163C6EDF0A007B03458A66F1035FB3E4FDF968284F21C3579D",
+      "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+      "asset_id": 828838321,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/TEMU-Invoice-PDF-Converter-4.7.17X.zip"
+    },
+    "cbp3499-x": {
+      "product_id": "cbp3499-x",
+      "name": "OTA.cbp3499-x.windows-x64.stable.zip",
+      "version": "1.0.31X",
+      "build": 2026120301,
+      "platform": "windows-x64",
+      "bytes": 125309553,
+      "sha256": "71D884FC09D9B092800976DD282D36F9F442A5A7BB48743C05DE2462AEB78544",
+      "signer_thumbprint": "6028F759564AB5A1C498C62F0F210714E76E7400",
+      "asset_id": 828838325,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/OTA.cbp3499-x.windows-x64.stable.zip"
+    },
+    "fda-itacs-checker-x": {
+      "product_id": "fda-itacs-checker-x",
+      "name": "FDA-ITACS-Checker-V3.1.12X.zip",
+      "version": "3.1.12X",
+      "build": null,
+      "platform": "chrome-extension",
+      "bytes": 361229,
+      "sha256": "D075B2DAAA909CEC5377ECF1C2B432BDE59E69043BF3833D4B95AD0CE1D0FBD0",
+      "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+      "asset_id": 828838320,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/FDA-ITACS-Checker-V3.1.12X.zip"
+    },
+    "fda-mail-sender-x": {
+      "product_id": "fda-mail-sender-x",
+      "name": "FDA-Mail-Sender-V3.0.12X.zip",
+      "version": "3.0.12X",
+      "build": null,
+      "platform": "chrome-extension",
+      "bytes": 77359,
+      "sha256": "812D494D1FEA8DA825C1F77DC25E932DE0FCC98BC9F2C7DCD02F4982A9DC5310",
+      "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+      "asset_id": 828838323,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/FDA-Mail-Sender-V3.0.12X.zip"
+    },
+    "magaya-batch-off-x": {
+      "product_id": "magaya-batch-off-x",
+      "name": "MAGAYA-Batch-Off-V1.0.12X.zip",
+      "version": "1.0.12X",
+      "build": null,
+      "platform": "chrome-extension",
+      "bytes": 47469,
+      "sha256": "2D43D982861437A8EE7528880673D965AFD3F14F9C3D53BF71D3A9C1B2CBA25A",
+      "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+      "asset_id": 828838361,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/MAGAYA-Batch-Off-V1.0.12X.zip"
     },
     "shein-hold-mail-sender-x": {
-      "version": "1.0.1X",
+      "product_id": "shein-hold-mail-sender-x",
+      "name": "SHEIN-Hold-Mail-Sender-V1.0.13X.zip",
+      "version": "1.0.13X",
+      "build": null,
       "platform": "chrome-extension",
-      "release_id": 432383432,
-      "tag": "x-client-recovery-2026110201",
-      "asset_id": 714333612,
-      "asset_name": "SHEIN-Hold-Mail-Sender-V1.0.1X.zip",
-      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/x-client-recovery-2026110201/SHEIN-Hold-Mail-Sender-V1.0.1X.zip",
-      "bytes": 46451,
-      "sha256": "2425D2250125EBC0ACA01BCF4D07D42D6EC772072BAFB89B01EBBE8732D04B6E",
+      "bytes": 65279,
+      "sha256": "23C6598FF01615770CFF0AF5488424A44BC7D10BCEF0E849D609147ECD300ECA",
       "signer_thumbprint": "6028F759564AB5A1C498C62F0F210714E76E7400",
-      "delivery": "manual_download_only",
-      "creates_device_offers": false
+      "asset_id": 828838364,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/SHEIN-Hold-Mail-Sender-V1.0.13X.zip"
     }
   },
   "shein_hold_mail_sender_x": {
@@ -1241,5 +1289,1274 @@
     "version": "1.0.1X",
     "change": "Remove lower sheet-information foldout; retain Open Sheet, fixed Sheet reading and original X identity.",
     "acceptance": "Signed ZIP passed isolated Chrome preview/fill and foldout checks; fresh GitHub download matched ZIP and all signed runtime files."
+  },
+  "manual_download_history": [
+    {
+      "recorded_before_release": "x-cbp3499-reader-2026120301",
+      "source_main": "9f3dd71d952e61d45ea68ca659097e17dd2b1b9b",
+      "entries": {
+        "acelynk-portable-x": {
+          "version": "3.9.1X",
+          "build": 2026110101,
+          "platform": "windows-x64",
+          "release_id": 430775227,
+          "tag": "x-ota-device-v1-acelynk-portable-x-2026110101-21d0afe0be51",
+          "asset_id": 699164391,
+          "asset_name": "OTA-DEVICE.acelynk-portable-x.windows-x64.2026110101.21d0afe0be51.zip",
+          "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/x-ota-device-v1-acelynk-portable-x-2026110101-21d0afe0be51/OTA-DEVICE.acelynk-portable-x.windows-x64.2026110101.21d0afe0be51.zip",
+          "bytes": 48047979,
+          "sha256": "21D0AFE0BE51216014DF9893173F78FD1D437E2D12295A163ABEBF6739BF6791",
+          "files": [
+            {
+              "name": "ACELYNK Tool X.exe",
+              "bytes": 48256728,
+              "sha256": "2197A7B7B4CF7E0B75DDDD0D765C650370C62F8927DFD072259F66B87B4A3C75"
+            }
+          ],
+          "signer_thumbprint": "07D2250BACA71A0EABDA670B6A2BD5A63F204453",
+          "delivery": "manual_download_only",
+          "creates_device_offers": false
+        },
+        "shein-hold-mail-sender-x": {
+          "version": "1.0.1X",
+          "platform": "chrome-extension",
+          "release_id": 432383432,
+          "tag": "x-client-recovery-2026110201",
+          "asset_id": 714333612,
+          "asset_name": "SHEIN-Hold-Mail-Sender-V1.0.1X.zip",
+          "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/x-client-recovery-2026110201/SHEIN-Hold-Mail-Sender-V1.0.1X.zip",
+          "bytes": 46451,
+          "sha256": "2425D2250125EBC0ACA01BCF4D07D42D6EC772072BAFB89B01EBBE8732D04B6E",
+          "signer_thumbprint": "6028F759564AB5A1C498C62F0F210714E76E7400",
+          "delivery": "manual_download_only",
+          "creates_device_offers": false
+        }
+      }
+    }
+  ],
+  "current_artifacts": [
+    {
+      "product_id": "acelynk-portable-x",
+      "name": "ACELYNK_Portable.V3.9.25X.zip",
+      "version": "3.9.25X",
+      "build": 2026112901,
+      "platform": "windows-x64",
+      "bytes": 48448352,
+      "sha256": "741F6264547300A5A85A9E80F8BAFC284A07AAB45FED44B1B21A34AD3B2493A9",
+      "files": [
+        {
+          "name": "ACELYNK Tool X.exe",
+          "bytes": 48658648,
+          "sha256": "7061CE0F045AA2F768D5C77A02196A7FC88EF77D121872272A915BC022D15773"
+        }
+      ],
+      "signer_thumbprint": "07D2250BACA71A0EABDA670B6A2BD5A63F204453",
+      "asset_id": 828838328,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/ACELYNK_Portable.V3.9.25X.zip",
+      "action": "preserved exact previously published bytes"
+    },
+    {
+      "product_id": "temu-invoice-4.6-x",
+      "name": "TEMU-Invoice-PDF-Converter-4.7.17X.zip",
+      "version": "4.7.17X",
+      "build": 2026112701,
+      "platform": "windows-x64",
+      "bytes": 17656464,
+      "sha256": "1F28F7FE16763F163C6EDF0A007B03458A66F1035FB3E4FDF968284F21C3579D",
+      "files": [
+        {
+          "name": "TEMU-Invoice-PDF-Converter-4.6完整版X.exe",
+          "bytes": 17683456,
+          "sha256": "FF89ED0C0947796007058A6A08D48F0B7128B600494121EFBDF3846C21555D6C"
+        }
+      ],
+      "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+      "asset_id": 828838321,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/TEMU-Invoice-PDF-Converter-4.7.17X.zip",
+      "action": "preserved exact previously published bytes"
+    },
+    {
+      "product_id": "cbp3499-x",
+      "name": "OTA.cbp3499-x.windows-x64.stable.zip",
+      "version": "1.0.31X",
+      "build": 2026120301,
+      "platform": "windows-x64",
+      "bytes": 125309553,
+      "sha256": "71D884FC09D9B092800976DD282D36F9F442A5A7BB48743C05DE2462AEB78544",
+      "files": [
+        {
+          "name": "CBP3499 V1 X.exe",
+          "bytes": 126082024,
+          "sha256": "FC044BB1DF95C31B9BD1BBEE86233A7E207241C0F46406521D66646752B7B40F"
+        }
+      ],
+      "signer_thumbprint": "6028F759564AB5A1C498C62F0F210714E76E7400",
+      "asset_id": 828838325,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/OTA.cbp3499-x.windows-x64.stable.zip",
+      "action": "new CBP reader repair"
+    },
+    {
+      "product_id": "fda-itacs-checker-x",
+      "name": "FDA-ITACS-Checker-V3.1.12X.zip",
+      "version": "3.1.12X",
+      "build": null,
+      "platform": "chrome-extension",
+      "bytes": 361229,
+      "sha256": "D075B2DAAA909CEC5377ECF1C2B432BDE59E69043BF3833D4B95AD0CE1D0FBD0",
+      "files": [
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/manifest.json",
+          "bytes": 1848,
+          "sha256": "D2AB20140E3F608055A4CE28E1CDE65DC77A360E35A0EAE3A68EB043F5255E64"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/TR-Z.cat",
+          "bytes": 11064,
+          "sha256": "9A37A44C79FE5C57A08A3D4EB571414DF5F3FCBA6A92500F724521533030D7C4"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/trz-plugin-ota-v1.json",
+          "bytes": 33,
+          "sha256": "498D588ED1D9347478A2BBB041CFE5CCAD29FD840C6FE19DCE1550FCD494F197"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/trz-plugin-profile-v1.json",
+          "bytes": 49,
+          "sha256": "39E779F7B4BF7CABAEDBEEDCBEA9488570FFC0815D0752472649FAA577758590"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/worker-3.1.12.js",
+          "bytes": 75,
+          "sha256": "F0B614C2B316B1C0D2C8539EFF8665D387DC987A6944BD92BF27C40A97C6FAD9"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/background.js",
+          "bytes": 8565,
+          "sha256": "37BAA968BDFBE53CAAA4CB6CA553A9CEB05AF0B374E79E78686D1A7C66A3D474"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/chrome-remove-runtime.js",
+          "bytes": 16230,
+          "sha256": "D62FE6937ED4C4203856BEDF9292DA675F192B92B7B7259F645BAAF075DD9321"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/chrome-remove.js",
+          "bytes": 12287,
+          "sha256": "183DFE6587CCC5B3F81DF4B73CB28806F02AA65B8F48352EC856E69121F67E66"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/content.js",
+          "bytes": 26027,
+          "sha256": "8E44BFB46C9B2DE6511D1F4612CF817615095D150B7593BD6C88AEA71CB195F0"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/core.js",
+          "bytes": 4170,
+          "sha256": "B59B8911EE2051DFB1F779080564F374C06F4492423CCE6F0CED2B2A877C7639"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/icons.js",
+          "bytes": 30582,
+          "sha256": "CE68201F8ADD70955C1EDEF0DB0F45C5D5B36B7C341D5B9559BE90B7F6AC6031"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/page-api.js",
+          "bytes": 12873,
+          "sha256": "B038289FCDFD9439A40B6B3D6D4898CA80B6252407258A06F719E91DA29E1C45"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/plugin-ota-reload.js",
+          "bytes": 1698,
+          "sha256": "F3FC5C21AC6F66BDFDFCBAC3EB2553E75E7D0E7D5F61462D656EB0D793BEF4BC"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/README.md",
+          "bytes": 1224,
+          "sha256": "5CA9C4FA5DFF274FA76995F16648A52F6B1EEB5FD6125DDAD88C2888363A905A"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/styles.js",
+          "bytes": 6636,
+          "sha256": "A138A449F3456757DA5FC54746A4F8C224C93EF699D6ACDDB7870CBD13DB6E15"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/trz-fresh-install-v2.json",
+          "bytes": 53,
+          "sha256": "A7AA4C67AED5D609E91E0D9A361ABE6BC9F807BCEB72B9BB2D2FD9ED998EA0C0"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/x-auth.js",
+          "bytes": 46255,
+          "sha256": "A45C39039800E8DD11AD4931785D477F6FAB67A4303002311E9A9ADF3E155A3C"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/x-config.js",
+          "bytes": 937,
+          "sha256": "3D1050B53ECCC502E252A9646D3A1A225655C8EC6A9C4B91008CD21BA8BC8192"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/assets/icon128.png",
+          "bytes": 20634,
+          "sha256": "BFDDD68EB7C0B54BE882C4433A68DC42247F4432E67DD3DE62DB6D00FB097510"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/assets/icon16.png",
+          "bytes": 729,
+          "sha256": "CFF1FE3394EDF6549B7FD353128B118926C93A52F96A2A8593AE72CF05F8827B"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/assets/icon32.png",
+          "bytes": 2000,
+          "sha256": "5A5EE0C766834B2E774C8FA53BBF12F5440335816067164FC7E3106797366AB3"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/assets/icon48.png",
+          "bytes": 3764,
+          "sha256": "99F102F5AAE591FB7BB915147021F8E9784217C7008A1716F6C7724C2C75E647"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/vendor/EXCELJS-LICENSE.txt",
+          "bytes": 1084,
+          "sha256": "2ED526B7E7C7681DC2347995B5036DDF73DC27D0539CDEA59B6D4A72B63A57A0"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/vendor/exceljs.min.js",
+          "bytes": 947702,
+          "sha256": "7E49DA68588E250DBB8BBA190D2CAA8AB3787CC0284BDA1D8B2F805C4DF742C9"
+        },
+        {
+          "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/vendor/LUCIDE-LICENSE.txt",
+          "bytes": 3208,
+          "sha256": "B495047BD93A9B06913511076F504DABA17D5BBEB3E0650F3BB53A4220329C57"
+        }
+      ],
+      "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+      "asset_id": 828838320,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/FDA-ITACS-Checker-V3.1.12X.zip",
+      "action": "preserved exact previously published bytes"
+    },
+    {
+      "product_id": "fda-mail-sender-x",
+      "name": "FDA-Mail-Sender-V3.0.12X.zip",
+      "version": "3.0.12X",
+      "build": null,
+      "platform": "chrome-extension",
+      "bytes": 77359,
+      "sha256": "812D494D1FEA8DA825C1F77DC25E932DE0FCC98BC9F2C7DCD02F4982A9DC5310",
+      "files": [
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/manifest.json",
+          "bytes": 2304,
+          "sha256": "5729CABAE0BFE1D87F28346E4C79567BB4C20A78A092A541C2A451529EDB7BB6"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/TR-Z.cat",
+          "bytes": 9690,
+          "sha256": "598025F287C7AEB5E065696E85ACDEDF40E246A4E62C0FD1E239C85DF2EE421E"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/trz-plugin-ota-v1.json",
+          "bytes": 33,
+          "sha256": "498D588ED1D9347478A2BBB041CFE5CCAD29FD840C6FE19DCE1550FCD494F197"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/trz-plugin-profile-v1.json",
+          "bytes": 49,
+          "sha256": "39E779F7B4BF7CABAEDBEEDCBEA9488570FFC0815D0752472649FAA577758590"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/worker-3.0.12.js",
+          "bytes": 74,
+          "sha256": "91501EE871104A7BE7A0D645D3486CB0E4E615A960D2E89A3C3A678EE349E458"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/background.js",
+          "bytes": 6105,
+          "sha256": "B0D19FA754A05010DC621B561137D010EEE4696E45DA2DBF3EB0DF364511D4BA"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/chrome-remove-runtime.js",
+          "bytes": 16230,
+          "sha256": "D62FE6937ED4C4203856BEDF9292DA675F192B92B7B7259F645BAAF075DD9321"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/chrome-remove.js",
+          "bytes": 12287,
+          "sha256": "183DFE6587CCC5B3F81DF4B73CB28806F02AA65B8F48352EC856E69121F67E66"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/content.js",
+          "bytes": 18012,
+          "sha256": "155506A41E385E07DC1AE1D01C5860542C5303D5C806F6C3C928EE52B2F47B30"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/icon128.png",
+          "bytes": 21521,
+          "sha256": "2312995718576B86BDE5DBE1CD05B69ADF94182C895F90CFCA9CCC460C0F5AA4"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/icon16.png",
+          "bytes": 705,
+          "sha256": "5F28E39391E8EDDE2F0C0FA34284E43F7E4D34032B20A3EA9296AA2038543159"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/icon32.png",
+          "bytes": 1996,
+          "sha256": "9AE5713C685F3364FD15D5119AE5D68DA1E83960E18D424492300D6A893D40E7"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/icon48.png",
+          "bytes": 3886,
+          "sha256": "838FAB999974C2F1C2A89C7CD4754920EB74C12F2F97B2FA88767E114DF02E8A"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/mail-reload-idle.js",
+          "bytes": 1636,
+          "sha256": "22DFF8E6B4B4A7D54C4E2E687D510CD22EF8019ECE8254AAFAF778310BEA42BA"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/panel-host.js",
+          "bytes": 6054,
+          "sha256": "9576A6A4DC4EA829DF2E00190734ED420D4AA22A37A624FC89ADC2A6EBF0E9D5"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/plugin-ota-reload.js",
+          "bytes": 1698,
+          "sha256": "F3FC5C21AC6F66BDFDFCBAC3EB2553E75E7D0E7D5F61462D656EB0D793BEF4BC"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/popup.css",
+          "bytes": 3505,
+          "sha256": "68C21F33AF72216B9C696B52958B2BDB682967DC486349FB09EFB8DFD83E8378"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/popup.html",
+          "bytes": 2494,
+          "sha256": "1E6EB31E60D5159F691324B6A939C8E171CEED979A8606CC7AC80F34EBA23BDB"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/popup.js",
+          "bytes": 22701,
+          "sha256": "5F4D493BCF7DD68AEAEBEA43B0AF22FE8F26BB9D2F8AA878D010F9CCD137F54C"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/trz-fresh-install-v2.json",
+          "bytes": 53,
+          "sha256": "A7AA4C67AED5D609E91E0D9A361ABE6BC9F807BCEB72B9BB2D2FD9ED998EA0C0"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/x-auth.js",
+          "bytes": 46255,
+          "sha256": "A45C39039800E8DD11AD4931785D477F6FAB67A4303002311E9A9ADF3E155A3C"
+        },
+        {
+          "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/x-config.js",
+          "bytes": 925,
+          "sha256": "F880084B3BD92C224865232C4F40EDA6A2E00810AC339204825B683C8747058E"
+        }
+      ],
+      "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+      "asset_id": 828838323,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/FDA-Mail-Sender-V3.0.12X.zip",
+      "action": "preserved exact previously published bytes"
+    },
+    {
+      "product_id": "magaya-batch-off-x",
+      "name": "MAGAYA-Batch-Off-V1.0.12X.zip",
+      "version": "1.0.12X",
+      "build": null,
+      "platform": "chrome-extension",
+      "bytes": 47469,
+      "sha256": "2D43D982861437A8EE7528880673D965AFD3F14F9C3D53BF71D3A9C1B2CBA25A",
+      "files": [
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/LICENSE",
+          "bytes": 1070,
+          "sha256": "F75E4E819F16A22FC129BCAA3C384C0713EA9AA044ECDDC2A61882F63C1FC535"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/manifest.json",
+          "bytes": 1495,
+          "sha256": "5591912E5DB71247587D899E1625CD16E8BA769250C74CB8C561E67B2E0070C9"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/TR-Z.cat",
+          "bytes": 8112,
+          "sha256": "DB4BAA417F2B11B06199FA8D8399290D53F45E09D6C8BE1E64887B691884E70E"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/trz-plugin-ota-v1.json",
+          "bytes": 33,
+          "sha256": "498D588ED1D9347478A2BBB041CFE5CCAD29FD840C6FE19DCE1550FCD494F197"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/trz-plugin-profile-v1.json",
+          "bytes": 49,
+          "sha256": "39E779F7B4BF7CABAEDBEEDCBEA9488570FFC0815D0752472649FAA577758590"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/worker-1.0.12.js",
+          "bytes": 78,
+          "sha256": "3C07A18B731B50BC58C956978D3675052375F3E5AF2B39F2CC9AA155A678C5DE"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/batch-core.js",
+          "bytes": 22190,
+          "sha256": "08E379C14991FD49FD0B2A41B17E624859BFD919B7DD2F516DB11497EEECEC88"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/chrome-remove-runtime.js",
+          "bytes": 16230,
+          "sha256": "D62FE6937ED4C4203856BEDF9292DA675F192B92B7B7259F645BAAF075DD9321"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/chrome-remove.js",
+          "bytes": 12287,
+          "sha256": "183DFE6587CCC5B3F81DF4B73CB28806F02AA65B8F48352EC856E69121F67E66"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/plugin-ota-reload.js",
+          "bytes": 1698,
+          "sha256": "F3FC5C21AC6F66BDFDFCBAC3EB2553E75E7D0E7D5F61462D656EB0D793BEF4BC"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/service-worker.js",
+          "bytes": 18181,
+          "sha256": "FCCB7B9C8919FD166772FA73C0991926A782CAC0721B723544AD87BB110BD3D0"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/trz-fresh-install-v2.json",
+          "bytes": 53,
+          "sha256": "A7AA4C67AED5D609E91E0D9A361ABE6BC9F807BCEB72B9BB2D2FD9ED998EA0C0"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/x-auth.js",
+          "bytes": 46255,
+          "sha256": "A45C39039800E8DD11AD4931785D477F6FAB67A4303002311E9A9ADF3E155A3C"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/x-config.js",
+          "bytes": 904,
+          "sha256": "99DB3D9C39EE4026BAB92E8D49EE64ADA17FF4B21331B52C05147CDCA971D73B"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/icons/128.png",
+          "bytes": 2482,
+          "sha256": "4ED66443E7F1848B63589216BC1107CD27DF613E8B2F6D773BF2062534370BB5"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/icons/16.png",
+          "bytes": 402,
+          "sha256": "B08D1470355EFC21B23C09ADB19B82D1EF218169F0973E40EB6F6BEDABC837EE"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/icons/32.png",
+          "bytes": 692,
+          "sha256": "93CF2E8CB4D2F87DF2484D26E83A7835C704D2F206E3DE25E905956083EE47A2"
+        },
+        {
+          "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/icons/48.png",
+          "bytes": 1027,
+          "sha256": "535227A1278E84A5A7B75A9FDFAFD633C10B50520286BD40EC2BD1A8E98541BF"
+        }
+      ],
+      "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+      "asset_id": 828838361,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/MAGAYA-Batch-Off-V1.0.12X.zip",
+      "action": "preserved exact previously published bytes"
+    },
+    {
+      "product_id": "shein-hold-mail-sender-x",
+      "name": "SHEIN-Hold-Mail-Sender-V1.0.13X.zip",
+      "version": "1.0.13X",
+      "build": null,
+      "platform": "chrome-extension",
+      "bytes": 65279,
+      "sha256": "23C6598FF01615770CFF0AF5488424A44BC7D10BCEF0E849D609147ECD300ECA",
+      "files": [
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/manifest.json",
+          "bytes": 2292,
+          "sha256": "501F80412C106CFD8698FB238877AB28FF31F51CB30DBDD24C9505DCBC496837"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/TR-Z.cat",
+          "bytes": 10647,
+          "sha256": "CFBFC664CAE4E79B8B8DBA9E08F157B4571E4BDBA9CFE2D77253207C0C0B541A"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/trz-plugin-ota-v1.json",
+          "bytes": 33,
+          "sha256": "498D588ED1D9347478A2BBB041CFE5CCAD29FD840C6FE19DCE1550FCD494F197"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/trz-plugin-profile-v1.json",
+          "bytes": 49,
+          "sha256": "39E779F7B4BF7CABAEDBEEDCBEA9488570FFC0815D0752472649FAA577758590"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/worker-1.0.13.js",
+          "bytes": 74,
+          "sha256": "A5D8BC5C24D15C5E9608810E19BD1EDDE87A490C36C7E13269D9269A36BE2B30"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/background.js",
+          "bytes": 24579,
+          "sha256": "74838B14C33E72F366A3B22726BD66AE016A96318416B988D0A059C8790A0FC6"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/chrome-remove-runtime.js",
+          "bytes": 16230,
+          "sha256": "D62FE6937ED4C4203856BEDF9292DA675F192B92B7B7259F645BAAF075DD9321"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/chrome-remove.js",
+          "bytes": 12287,
+          "sha256": "183DFE6587CCC5B3F81DF4B73CB28806F02AA65B8F48352EC856E69121F67E66"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/engine.js",
+          "bytes": 16104,
+          "sha256": "97D2DF17AB805DA0493695ACAB9C93C508CF13252AF99225184339691CDCA538"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/icon128.png",
+          "bytes": 1740,
+          "sha256": "F1BC218AEA53CF15F79E7FB18663C991ABB50280FAF2BBD883669440F0FC36B8"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/icon16.png",
+          "bytes": 284,
+          "sha256": "6E4D331E525474EA5EC2F78853845FD239A17217EAFD0DAC033A4C64E3C5DF1B"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/icon32.png",
+          "bytes": 499,
+          "sha256": "6149D3128E89189C549E4C006F1BFA124365B2E2C470DE5D8F94A4A4AE38EAEC"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/icon48.png",
+          "bytes": 693,
+          "sha256": "BC2692496693E10DD600A84693F7D143C92F4BEEAA190B1F9BDACE30DF6EFC70"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/LICENSE",
+          "bytes": 1070,
+          "sha256": "F75E4E819F16A22FC129BCAA3C384C0713EA9AA044ECDDC2A61882F63C1FC535"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/mail-adapter.js",
+          "bytes": 19375,
+          "sha256": "D8FA730428A1DC00FC3057E9A8859606659A2A05D97B213419AD2A293F38CA01"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/mail-reload-idle.js",
+          "bytes": 1636,
+          "sha256": "22DFF8E6B4B4A7D54C4E2E687D510CD22EF8019ECE8254AAFAF778310BEA42BA"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/panel-host.js",
+          "bytes": 5119,
+          "sha256": "FDA1A9ACE0FE3C097D44E2BFE68F297981D8688257F9A03711C24539607A5440"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/plugin-ota-reload.js",
+          "bytes": 1698,
+          "sha256": "F3FC5C21AC6F66BDFDFCBAC3EB2553E75E7D0E7D5F61462D656EB0D793BEF4BC"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/trz-fresh-install-v2.json",
+          "bytes": 53,
+          "sha256": "A7AA4C67AED5D609E91E0D9A361ABE6BC9F807BCEB72B9BB2D2FD9ED998EA0C0"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/ui.css",
+          "bytes": 3914,
+          "sha256": "0507F2FA04393C25C3970065B7C5CF123C9100FEEB990B76047A19977AE6211D"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/ui.html",
+          "bytes": 2634,
+          "sha256": "C04C88806F258D595FA1E30C2B5585E69BE602F77EB1D8A34BD10C5D66400B4F"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/ui.js",
+          "bytes": 12048,
+          "sha256": "8761218051637D4BB0A96BF21520B545462EC370DA549681A99E5C5A63EC5F5A"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/x-auth.js",
+          "bytes": 46161,
+          "sha256": "60FA9FBEA617E1399D3A61864F88F471F166B0760D23E30B7481D508C259C186"
+        },
+        {
+          "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/x-config.js",
+          "bytes": 850,
+          "sha256": "9D54CFC42A817DE76922584737A8AB0871EEF95400E288FFF8A409A1572DD1BD"
+        }
+      ],
+      "signer_thumbprint": "6028F759564AB5A1C498C62F0F210714E76E7400",
+      "asset_id": 828838364,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/SHEIN-Hold-Mail-Sender-V1.0.13X.zip",
+      "action": "preserved exact previously published bytes"
+    }
+  ],
+  "current_release_distribution": {
+    "tag": "x-cbp3499-reader-2026120301",
+    "release_id": 468285739,
+    "asset_count": 7,
+    "assets": [
+      {
+        "product_id": "acelynk-portable-x",
+        "name": "ACELYNK_Portable.V3.9.25X.zip",
+        "version": "3.9.25X",
+        "build": 2026112901,
+        "platform": "windows-x64",
+        "bytes": 48448352,
+        "sha256": "741F6264547300A5A85A9E80F8BAFC284A07AAB45FED44B1B21A34AD3B2493A9",
+        "files": [
+          {
+            "name": "ACELYNK Tool X.exe",
+            "bytes": 48658648,
+            "sha256": "7061CE0F045AA2F768D5C77A02196A7FC88EF77D121872272A915BC022D15773"
+          }
+        ],
+        "signer_thumbprint": "07D2250BACA71A0EABDA670B6A2BD5A63F204453",
+        "asset_id": 828838328,
+        "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/ACELYNK_Portable.V3.9.25X.zip",
+        "action": "preserved exact previously published bytes"
+      },
+      {
+        "product_id": "temu-invoice-4.6-x",
+        "name": "TEMU-Invoice-PDF-Converter-4.7.17X.zip",
+        "version": "4.7.17X",
+        "build": 2026112701,
+        "platform": "windows-x64",
+        "bytes": 17656464,
+        "sha256": "1F28F7FE16763F163C6EDF0A007B03458A66F1035FB3E4FDF968284F21C3579D",
+        "files": [
+          {
+            "name": "TEMU-Invoice-PDF-Converter-4.6完整版X.exe",
+            "bytes": 17683456,
+            "sha256": "FF89ED0C0947796007058A6A08D48F0B7128B600494121EFBDF3846C21555D6C"
+          }
+        ],
+        "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+        "asset_id": 828838321,
+        "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/TEMU-Invoice-PDF-Converter-4.7.17X.zip",
+        "action": "preserved exact previously published bytes"
+      },
+      {
+        "product_id": "cbp3499-x",
+        "name": "OTA.cbp3499-x.windows-x64.stable.zip",
+        "version": "1.0.31X",
+        "build": 2026120301,
+        "platform": "windows-x64",
+        "bytes": 125309553,
+        "sha256": "71D884FC09D9B092800976DD282D36F9F442A5A7BB48743C05DE2462AEB78544",
+        "files": [
+          {
+            "name": "CBP3499 V1 X.exe",
+            "bytes": 126082024,
+            "sha256": "FC044BB1DF95C31B9BD1BBEE86233A7E207241C0F46406521D66646752B7B40F"
+          }
+        ],
+        "signer_thumbprint": "6028F759564AB5A1C498C62F0F210714E76E7400",
+        "asset_id": 828838325,
+        "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/OTA.cbp3499-x.windows-x64.stable.zip",
+        "action": "new CBP reader repair"
+      },
+      {
+        "product_id": "fda-itacs-checker-x",
+        "name": "FDA-ITACS-Checker-V3.1.12X.zip",
+        "version": "3.1.12X",
+        "build": null,
+        "platform": "chrome-extension",
+        "bytes": 361229,
+        "sha256": "D075B2DAAA909CEC5377ECF1C2B432BDE59E69043BF3833D4B95AD0CE1D0FBD0",
+        "files": [
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/manifest.json",
+            "bytes": 1848,
+            "sha256": "D2AB20140E3F608055A4CE28E1CDE65DC77A360E35A0EAE3A68EB043F5255E64"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/TR-Z.cat",
+            "bytes": 11064,
+            "sha256": "9A37A44C79FE5C57A08A3D4EB571414DF5F3FCBA6A92500F724521533030D7C4"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/trz-plugin-ota-v1.json",
+            "bytes": 33,
+            "sha256": "498D588ED1D9347478A2BBB041CFE5CCAD29FD840C6FE19DCE1550FCD494F197"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/trz-plugin-profile-v1.json",
+            "bytes": 49,
+            "sha256": "39E779F7B4BF7CABAEDBEEDCBEA9488570FFC0815D0752472649FAA577758590"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/worker-3.1.12.js",
+            "bytes": 75,
+            "sha256": "F0B614C2B316B1C0D2C8539EFF8665D387DC987A6944BD92BF27C40A97C6FAD9"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/background.js",
+            "bytes": 8565,
+            "sha256": "37BAA968BDFBE53CAAA4CB6CA553A9CEB05AF0B374E79E78686D1A7C66A3D474"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/chrome-remove-runtime.js",
+            "bytes": 16230,
+            "sha256": "D62FE6937ED4C4203856BEDF9292DA675F192B92B7B7259F645BAAF075DD9321"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/chrome-remove.js",
+            "bytes": 12287,
+            "sha256": "183DFE6587CCC5B3F81DF4B73CB28806F02AA65B8F48352EC856E69121F67E66"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/content.js",
+            "bytes": 26027,
+            "sha256": "8E44BFB46C9B2DE6511D1F4612CF817615095D150B7593BD6C88AEA71CB195F0"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/core.js",
+            "bytes": 4170,
+            "sha256": "B59B8911EE2051DFB1F779080564F374C06F4492423CCE6F0CED2B2A877C7639"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/icons.js",
+            "bytes": 30582,
+            "sha256": "CE68201F8ADD70955C1EDEF0DB0F45C5D5B36B7C341D5B9559BE90B7F6AC6031"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/page-api.js",
+            "bytes": 12873,
+            "sha256": "B038289FCDFD9439A40B6B3D6D4898CA80B6252407258A06F719E91DA29E1C45"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/plugin-ota-reload.js",
+            "bytes": 1698,
+            "sha256": "F3FC5C21AC6F66BDFDFCBAC3EB2553E75E7D0E7D5F61462D656EB0D793BEF4BC"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/README.md",
+            "bytes": 1224,
+            "sha256": "5CA9C4FA5DFF274FA76995F16648A52F6B1EEB5FD6125DDAD88C2888363A905A"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/styles.js",
+            "bytes": 6636,
+            "sha256": "A138A449F3456757DA5FC54746A4F8C224C93EF699D6ACDDB7870CBD13DB6E15"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/trz-fresh-install-v2.json",
+            "bytes": 53,
+            "sha256": "A7AA4C67AED5D609E91E0D9A361ABE6BC9F807BCEB72B9BB2D2FD9ED998EA0C0"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/x-auth.js",
+            "bytes": 46255,
+            "sha256": "A45C39039800E8DD11AD4931785D477F6FAB67A4303002311E9A9ADF3E155A3C"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/x-config.js",
+            "bytes": 937,
+            "sha256": "3D1050B53ECCC502E252A9646D3A1A225655C8EC6A9C4B91008CD21BA8BC8192"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/assets/icon128.png",
+            "bytes": 20634,
+            "sha256": "BFDDD68EB7C0B54BE882C4433A68DC42247F4432E67DD3DE62DB6D00FB097510"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/assets/icon16.png",
+            "bytes": 729,
+            "sha256": "CFF1FE3394EDF6549B7FD353128B118926C93A52F96A2A8593AE72CF05F8827B"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/assets/icon32.png",
+            "bytes": 2000,
+            "sha256": "5A5EE0C766834B2E774C8FA53BBF12F5440335816067164FC7E3106797366AB3"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/assets/icon48.png",
+            "bytes": 3764,
+            "sha256": "99F102F5AAE591FB7BB915147021F8E9784217C7008A1716F6C7724C2C75E647"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/vendor/EXCELJS-LICENSE.txt",
+            "bytes": 1084,
+            "sha256": "2ED526B7E7C7681DC2347995B5036DDF73DC27D0539CDEA59B6D4A72B63A57A0"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/vendor/exceljs.min.js",
+            "bytes": 947702,
+            "sha256": "7E49DA68588E250DBB8BBA190D2CAA8AB3787CC0284BDA1D8B2F805C4DF742C9"
+          },
+          {
+            "name": "FDA-ITACS-Checker-V3.1.12X/release-3.1.12/vendor/LUCIDE-LICENSE.txt",
+            "bytes": 3208,
+            "sha256": "B495047BD93A9B06913511076F504DABA17D5BBEB3E0650F3BB53A4220329C57"
+          }
+        ],
+        "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+        "asset_id": 828838320,
+        "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/FDA-ITACS-Checker-V3.1.12X.zip",
+        "action": "preserved exact previously published bytes"
+      },
+      {
+        "product_id": "fda-mail-sender-x",
+        "name": "FDA-Mail-Sender-V3.0.12X.zip",
+        "version": "3.0.12X",
+        "build": null,
+        "platform": "chrome-extension",
+        "bytes": 77359,
+        "sha256": "812D494D1FEA8DA825C1F77DC25E932DE0FCC98BC9F2C7DCD02F4982A9DC5310",
+        "files": [
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/manifest.json",
+            "bytes": 2304,
+            "sha256": "5729CABAE0BFE1D87F28346E4C79567BB4C20A78A092A541C2A451529EDB7BB6"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/TR-Z.cat",
+            "bytes": 9690,
+            "sha256": "598025F287C7AEB5E065696E85ACDEDF40E246A4E62C0FD1E239C85DF2EE421E"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/trz-plugin-ota-v1.json",
+            "bytes": 33,
+            "sha256": "498D588ED1D9347478A2BBB041CFE5CCAD29FD840C6FE19DCE1550FCD494F197"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/trz-plugin-profile-v1.json",
+            "bytes": 49,
+            "sha256": "39E779F7B4BF7CABAEDBEEDCBEA9488570FFC0815D0752472649FAA577758590"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/worker-3.0.12.js",
+            "bytes": 74,
+            "sha256": "91501EE871104A7BE7A0D645D3486CB0E4E615A960D2E89A3C3A678EE349E458"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/background.js",
+            "bytes": 6105,
+            "sha256": "B0D19FA754A05010DC621B561137D010EEE4696E45DA2DBF3EB0DF364511D4BA"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/chrome-remove-runtime.js",
+            "bytes": 16230,
+            "sha256": "D62FE6937ED4C4203856BEDF9292DA675F192B92B7B7259F645BAAF075DD9321"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/chrome-remove.js",
+            "bytes": 12287,
+            "sha256": "183DFE6587CCC5B3F81DF4B73CB28806F02AA65B8F48352EC856E69121F67E66"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/content.js",
+            "bytes": 18012,
+            "sha256": "155506A41E385E07DC1AE1D01C5860542C5303D5C806F6C3C928EE52B2F47B30"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/icon128.png",
+            "bytes": 21521,
+            "sha256": "2312995718576B86BDE5DBE1CD05B69ADF94182C895F90CFCA9CCC460C0F5AA4"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/icon16.png",
+            "bytes": 705,
+            "sha256": "5F28E39391E8EDDE2F0C0FA34284E43F7E4D34032B20A3EA9296AA2038543159"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/icon32.png",
+            "bytes": 1996,
+            "sha256": "9AE5713C685F3364FD15D5119AE5D68DA1E83960E18D424492300D6A893D40E7"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/icon48.png",
+            "bytes": 3886,
+            "sha256": "838FAB999974C2F1C2A89C7CD4754920EB74C12F2F97B2FA88767E114DF02E8A"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/mail-reload-idle.js",
+            "bytes": 1636,
+            "sha256": "22DFF8E6B4B4A7D54C4E2E687D510CD22EF8019ECE8254AAFAF778310BEA42BA"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/panel-host.js",
+            "bytes": 6054,
+            "sha256": "9576A6A4DC4EA829DF2E00190734ED420D4AA22A37A624FC89ADC2A6EBF0E9D5"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/plugin-ota-reload.js",
+            "bytes": 1698,
+            "sha256": "F3FC5C21AC6F66BDFDFCBAC3EB2553E75E7D0E7D5F61462D656EB0D793BEF4BC"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/popup.css",
+            "bytes": 3505,
+            "sha256": "68C21F33AF72216B9C696B52958B2BDB682967DC486349FB09EFB8DFD83E8378"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/popup.html",
+            "bytes": 2494,
+            "sha256": "1E6EB31E60D5159F691324B6A939C8E171CEED979A8606CC7AC80F34EBA23BDB"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/popup.js",
+            "bytes": 22701,
+            "sha256": "5F4D493BCF7DD68AEAEBEA43B0AF22FE8F26BB9D2F8AA878D010F9CCD137F54C"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/trz-fresh-install-v2.json",
+            "bytes": 53,
+            "sha256": "A7AA4C67AED5D609E91E0D9A361ABE6BC9F807BCEB72B9BB2D2FD9ED998EA0C0"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/x-auth.js",
+            "bytes": 46255,
+            "sha256": "A45C39039800E8DD11AD4931785D477F6FAB67A4303002311E9A9ADF3E155A3C"
+          },
+          {
+            "name": "FDA-Mail-Sender-V3.0.12X/release-3.0.12/x-config.js",
+            "bytes": 925,
+            "sha256": "F880084B3BD92C224865232C4F40EDA6A2E00810AC339204825B683C8747058E"
+          }
+        ],
+        "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+        "asset_id": 828838323,
+        "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/FDA-Mail-Sender-V3.0.12X.zip",
+        "action": "preserved exact previously published bytes"
+      },
+      {
+        "product_id": "magaya-batch-off-x",
+        "name": "MAGAYA-Batch-Off-V1.0.12X.zip",
+        "version": "1.0.12X",
+        "build": null,
+        "platform": "chrome-extension",
+        "bytes": 47469,
+        "sha256": "2D43D982861437A8EE7528880673D965AFD3F14F9C3D53BF71D3A9C1B2CBA25A",
+        "files": [
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/LICENSE",
+            "bytes": 1070,
+            "sha256": "F75E4E819F16A22FC129BCAA3C384C0713EA9AA044ECDDC2A61882F63C1FC535"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/manifest.json",
+            "bytes": 1495,
+            "sha256": "5591912E5DB71247587D899E1625CD16E8BA769250C74CB8C561E67B2E0070C9"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/TR-Z.cat",
+            "bytes": 8112,
+            "sha256": "DB4BAA417F2B11B06199FA8D8399290D53F45E09D6C8BE1E64887B691884E70E"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/trz-plugin-ota-v1.json",
+            "bytes": 33,
+            "sha256": "498D588ED1D9347478A2BBB041CFE5CCAD29FD840C6FE19DCE1550FCD494F197"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/trz-plugin-profile-v1.json",
+            "bytes": 49,
+            "sha256": "39E779F7B4BF7CABAEDBEEDCBEA9488570FFC0815D0752472649FAA577758590"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/worker-1.0.12.js",
+            "bytes": 78,
+            "sha256": "3C07A18B731B50BC58C956978D3675052375F3E5AF2B39F2CC9AA155A678C5DE"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/batch-core.js",
+            "bytes": 22190,
+            "sha256": "08E379C14991FD49FD0B2A41B17E624859BFD919B7DD2F516DB11497EEECEC88"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/chrome-remove-runtime.js",
+            "bytes": 16230,
+            "sha256": "D62FE6937ED4C4203856BEDF9292DA675F192B92B7B7259F645BAAF075DD9321"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/chrome-remove.js",
+            "bytes": 12287,
+            "sha256": "183DFE6587CCC5B3F81DF4B73CB28806F02AA65B8F48352EC856E69121F67E66"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/plugin-ota-reload.js",
+            "bytes": 1698,
+            "sha256": "F3FC5C21AC6F66BDFDFCBAC3EB2553E75E7D0E7D5F61462D656EB0D793BEF4BC"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/service-worker.js",
+            "bytes": 18181,
+            "sha256": "FCCB7B9C8919FD166772FA73C0991926A782CAC0721B723544AD87BB110BD3D0"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/trz-fresh-install-v2.json",
+            "bytes": 53,
+            "sha256": "A7AA4C67AED5D609E91E0D9A361ABE6BC9F807BCEB72B9BB2D2FD9ED998EA0C0"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/x-auth.js",
+            "bytes": 46255,
+            "sha256": "A45C39039800E8DD11AD4931785D477F6FAB67A4303002311E9A9ADF3E155A3C"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/x-config.js",
+            "bytes": 904,
+            "sha256": "99DB3D9C39EE4026BAB92E8D49EE64ADA17FF4B21331B52C05147CDCA971D73B"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/icons/128.png",
+            "bytes": 2482,
+            "sha256": "4ED66443E7F1848B63589216BC1107CD27DF613E8B2F6D773BF2062534370BB5"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/icons/16.png",
+            "bytes": 402,
+            "sha256": "B08D1470355EFC21B23C09ADB19B82D1EF218169F0973E40EB6F6BEDABC837EE"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/icons/32.png",
+            "bytes": 692,
+            "sha256": "93CF2E8CB4D2F87DF2484D26E83A7835C704D2F206E3DE25E905956083EE47A2"
+          },
+          {
+            "name": "MAGAYA-Batch-Off-V1.0.12X/release-1.0.12/icons/48.png",
+            "bytes": 1027,
+            "sha256": "535227A1278E84A5A7B75A9FDFAFD633C10B50520286BD40EC2BD1A8E98541BF"
+          }
+        ],
+        "signer_thumbprint": "516DE0AC4C0686C671578EDB7A98B3EB054176B9",
+        "asset_id": 828838361,
+        "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/MAGAYA-Batch-Off-V1.0.12X.zip",
+        "action": "preserved exact previously published bytes"
+      },
+      {
+        "product_id": "shein-hold-mail-sender-x",
+        "name": "SHEIN-Hold-Mail-Sender-V1.0.13X.zip",
+        "version": "1.0.13X",
+        "build": null,
+        "platform": "chrome-extension",
+        "bytes": 65279,
+        "sha256": "23C6598FF01615770CFF0AF5488424A44BC7D10BCEF0E849D609147ECD300ECA",
+        "files": [
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/manifest.json",
+            "bytes": 2292,
+            "sha256": "501F80412C106CFD8698FB238877AB28FF31F51CB30DBDD24C9505DCBC496837"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/TR-Z.cat",
+            "bytes": 10647,
+            "sha256": "CFBFC664CAE4E79B8B8DBA9E08F157B4571E4BDBA9CFE2D77253207C0C0B541A"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/trz-plugin-ota-v1.json",
+            "bytes": 33,
+            "sha256": "498D588ED1D9347478A2BBB041CFE5CCAD29FD840C6FE19DCE1550FCD494F197"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/trz-plugin-profile-v1.json",
+            "bytes": 49,
+            "sha256": "39E779F7B4BF7CABAEDBEEDCBEA9488570FFC0815D0752472649FAA577758590"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/worker-1.0.13.js",
+            "bytes": 74,
+            "sha256": "A5D8BC5C24D15C5E9608810E19BD1EDDE87A490C36C7E13269D9269A36BE2B30"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/background.js",
+            "bytes": 24579,
+            "sha256": "74838B14C33E72F366A3B22726BD66AE016A96318416B988D0A059C8790A0FC6"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/chrome-remove-runtime.js",
+            "bytes": 16230,
+            "sha256": "D62FE6937ED4C4203856BEDF9292DA675F192B92B7B7259F645BAAF075DD9321"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/chrome-remove.js",
+            "bytes": 12287,
+            "sha256": "183DFE6587CCC5B3F81DF4B73CB28806F02AA65B8F48352EC856E69121F67E66"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/engine.js",
+            "bytes": 16104,
+            "sha256": "97D2DF17AB805DA0493695ACAB9C93C508CF13252AF99225184339691CDCA538"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/icon128.png",
+            "bytes": 1740,
+            "sha256": "F1BC218AEA53CF15F79E7FB18663C991ABB50280FAF2BBD883669440F0FC36B8"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/icon16.png",
+            "bytes": 284,
+            "sha256": "6E4D331E525474EA5EC2F78853845FD239A17217EAFD0DAC033A4C64E3C5DF1B"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/icon32.png",
+            "bytes": 499,
+            "sha256": "6149D3128E89189C549E4C006F1BFA124365B2E2C470DE5D8F94A4A4AE38EAEC"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/icon48.png",
+            "bytes": 693,
+            "sha256": "BC2692496693E10DD600A84693F7D143C92F4BEEAA190B1F9BDACE30DF6EFC70"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/LICENSE",
+            "bytes": 1070,
+            "sha256": "F75E4E819F16A22FC129BCAA3C384C0713EA9AA044ECDDC2A61882F63C1FC535"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/mail-adapter.js",
+            "bytes": 19375,
+            "sha256": "D8FA730428A1DC00FC3057E9A8859606659A2A05D97B213419AD2A293F38CA01"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/mail-reload-idle.js",
+            "bytes": 1636,
+            "sha256": "22DFF8E6B4B4A7D54C4E2E687D510CD22EF8019ECE8254AAFAF778310BEA42BA"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/panel-host.js",
+            "bytes": 5119,
+            "sha256": "FDA1A9ACE0FE3C097D44E2BFE68F297981D8688257F9A03711C24539607A5440"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/plugin-ota-reload.js",
+            "bytes": 1698,
+            "sha256": "F3FC5C21AC6F66BDFDFCBAC3EB2553E75E7D0E7D5F61462D656EB0D793BEF4BC"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/trz-fresh-install-v2.json",
+            "bytes": 53,
+            "sha256": "A7AA4C67AED5D609E91E0D9A361ABE6BC9F807BCEB72B9BB2D2FD9ED998EA0C0"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/ui.css",
+            "bytes": 3914,
+            "sha256": "0507F2FA04393C25C3970065B7C5CF123C9100FEEB990B76047A19977AE6211D"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/ui.html",
+            "bytes": 2634,
+            "sha256": "C04C88806F258D595FA1E30C2B5585E69BE602F77EB1D8A34BD10C5D66400B4F"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/ui.js",
+            "bytes": 12048,
+            "sha256": "8761218051637D4BB0A96BF21520B545462EC370DA549681A99E5C5A63EC5F5A"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/x-auth.js",
+            "bytes": 46161,
+            "sha256": "60FA9FBEA617E1399D3A61864F88F471F166B0760D23E30B7481D508C259C186"
+          },
+          {
+            "name": "SHEIN-Hold-Mail-Sender-V1.0.13X/release-1.0.13/x-config.js",
+            "bytes": 850,
+            "sha256": "9D54CFC42A817DE76922584737A8AB0871EEF95400E288FFF8A409A1572DD1BD"
+          }
+        ],
+        "signer_thumbprint": "6028F759564AB5A1C498C62F0F210714E76E7400",
+        "asset_id": 828838364,
+        "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/SHEIN-Hold-Mail-Sender-V1.0.13X.zip",
+        "action": "preserved exact previously published bytes"
+      }
+    ],
+    "publication_state_authority": "GitHub Release API",
+    "production_device_offers_created": false,
+    "production_OTA_plans_changed": false,
+    "historical_releases_and_precise_asset_urls_retained": true,
+    "uploaded_assets_digest_verified": true
+  },
+  "cbp3499_reader_update_20261203": {
+    "version": "1.0.31X",
+    "build": 2026120301,
+    "product_id": "cbp3499-x",
+    "stable_executable": "CBP3499 V1 X.exe",
+    "signer_thumbprint": "6028F759564AB5A1C498C62F0F210714E76E7400",
+    "normal_package": {
+      "product_id": "cbp3499-x",
+      "name": "OTA.cbp3499-x.windows-x64.stable.zip",
+      "version": "1.0.31X",
+      "build": 2026120301,
+      "platform": "windows-x64",
+      "bytes": 125309553,
+      "sha256": "71D884FC09D9B092800976DD282D36F9F442A5A7BB48743C05DE2462AEB78544",
+      "files": [
+        {
+          "name": "CBP3499 V1 X.exe",
+          "bytes": 126082024,
+          "sha256": "FC044BB1DF95C31B9BD1BBEE86233A7E207241C0F46406521D66646752B7B40F"
+        }
+      ],
+      "signer_thumbprint": "6028F759564AB5A1C498C62F0F210714E76E7400",
+      "asset_id": 828838325,
+      "download_url": "https://github.com/TR-Z/X-RELEASE/releases/download/untagged-a6384489f64ed13474b1/OTA.cbp3499-x.windows-x64.stable.zip",
+      "action": "new CBP reader repair"
+    },
+    "business_changes": [
+      "Read selected open shipment window by table row and target cell",
+      "Read carton metadata below product table",
+      "Preserve blank cells and read only English-description column",
+      "Do not reject a valid description because price, weight or product quantity is blank or formatted",
+      "Prefer complete structured data without allowing a weak fallback to erase it; actual conflicts remain reviewable"
+    ],
+    "business_contract": {
+      "imported_fields": [
+        "house",
+        "ref",
+        "carton",
+        "description"
+      ],
+      "leading_zero_identifiers_retained": true,
+      "new_detail_quantity": "1",
+      "new_detail_unit": "Parcel",
+      "existing_quantity_unit_preserved": true,
+      "description_rule": "Source order, remove duplicates, keep all up to five unique names; above five keep first three; user may add manually"
+    },
+    "reading_module_bindings": {
+      "shipment_detail.py": {
+        "sha256": "E83BEAEC3DD031816C83EF7BE0875D8C00EC976AA25F24CC0679325E568AEBB6",
+        "ordinary_and_X_same_bytes": true
+      },
+      "window_details.py": {
+        "sha256": "D827EC7F0939CEF4ABD0028CA833A5E6449195B310EE55A3AB3B9AE18975269E",
+        "ordinary_and_X_same_bytes": true
+      }
+    },
+    "validation": {
+      "ordinary_signed_executable_current_business_window_read_and_apply": "passed; captured in Root private ordinary acceptance",
+      "X_actual_PYZ_health_authorization_update_recovery": {
+        "all_passed": true,
+        "test_count": 186,
+        "source": "Actual final signed-package bytecode with synthetic credentials/transport/window fixtures; real signed EXE inert health separately passed",
+        "acceptance_sha256": "392C12C006D2C16C52112D94B56BCA1BB0A4C153C09EC75DCE7D3EA4F4B4E270",
+        "no_real_Gate_Owner_or_device_plan": true
+      },
+      "X_real_Root_authorized_default_GUI_tested": false,
+      "scope": "Actual signed-package static/bytecode/health and isolated SDK/Tk/parser/UIA acceptance. Ordinary current real shipment window read uses identical reading modules; X default startup against real Root not claimed."
+    },
+    "identity_control_scope": "Business reader repair only; original Root, schema, product/device/credential identity and original expiry retained by existing control modules; final exact-coverage checks are in Root private QA",
+    "companion_remove": {
+      "version": "1.0.32X",
+      "build": 2026120302,
+      "status": "Separate shared-catalog registration after actual normal-package remote proof; not a client-download asset",
+      "normal_build_strictly_lower_than_remove": true,
+      "shared_catalog_registration_only_zero_targets_required": true,
+      "published_asset_url": null,
+      "receipt_sha256": null
+    },
+    "production_business_submission_performed": false,
+    "production_device_approval_or_uninstall_performed": false
   }
 }
