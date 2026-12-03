@@ -3,7 +3,7 @@
   "author": "Tingrui Zhang",
   "copyright": "Copyright (c) 2026 Tingrui Zhang",
   "release": "x-cbp3499-reader-2026120301",
-  "status": "Current seven-client distribution; GitHub Release API is authoritative for live publication state",
+  "status": "Current seven-client distribution published and actual downloads verified; GitHub Release API is authoritative",
   "layout": "one executable per desktop ZIP; pure Chrome extension per plugin ZIP",
   "credentials_included": false,
   "artifacts": [
@@ -2476,7 +2476,8 @@
     "production_device_offers_created": false,
     "production_OTA_plans_changed": false,
     "historical_releases_and_precise_asset_urls_retained": true,
-    "uploaded_assets_digest_verified": true
+    "uploaded_assets_digest_verified": true,
+    "formal_downloads_verified": true
   },
   "cbp3499_reader_update_20261203": {
     "version": "1.0.31X",
@@ -2544,19 +2545,32 @@
         "no_real_Gate_Owner_or_device_plan": true
       },
       "X_real_Root_authorized_default_GUI_tested": false,
-      "scope": "Actual signed-package static/bytecode/health and isolated SDK/Tk/parser/UIA acceptance. Ordinary current real shipment window read uses identical reading modules; X default startup against real Root not claimed."
+      "scope": "Actual signed-package static/bytecode/health and isolated SDK/Tk/parser/UIA acceptance. Ordinary current real shipment window read uses identical reading modules; X default startup against real Root not claimed.",
+      "formal_normal_download_and_original_signer_verified": true
     },
     "identity_control_scope": "Business reader repair only; original Root, schema, product/device/credential identity and original expiry retained by existing control modules; final exact-coverage checks are in Root private QA",
     "companion_remove": {
       "version": "1.0.32X",
       "build": 2026120302,
-      "status": "Separate shared-catalog registration after actual normal-package remote proof; not a client-download asset",
+      "status": "Shared catalog registered and independent download verified; no customer offer",
       "normal_build_strictly_lower_than_remove": true,
       "shared_catalog_registration_only_zero_targets_required": true,
-      "published_asset_url": null,
-      "receipt_sha256": null
+      "published_asset_url": "https://github.com/TR-Z/X-RELEASE/releases/download/x-ota-device-v1-cbp3499-x-2026120302-34fe808c2845/OTA-REMOVE.cbp3499-x.windows-x64.2026120302.34fe808c2845.zip",
+      "receipt_sha256": "982b8958b0c0fbb707913a8e2c5cd781844710bee119511d0fb552382d70a5d0",
+      "zip_sha256": "34fe808c28456d47455bf2e41f1188ebf898ea73c9f46c8ad740ec04cebe2131",
+      "targets": 0,
+      "offers": 0,
+      "disabled": 0,
+      "actual_PYC_receiver_tests": 46,
+      "actual_PYC_native_tests": 49
     },
     "production_business_submission_performed": false,
-    "production_device_approval_or_uninstall_performed": false
+    "production_device_approval_or_uninstall_performed": false,
+    "publication": {
+      "release_id": 468285739,
+      "normal_asset_id": 828838325,
+      "all_seven_downloads_verified": true,
+      "existing_other_six_packages_preserved": true
+    }
   }
 }
